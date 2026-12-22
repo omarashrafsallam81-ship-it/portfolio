@@ -284,6 +284,22 @@ h2{
   border-top:1px solid var(--rule);
 }
 
+.project-shot{
+  margin:0 0 6px;
+  border:1px solid var(--rule);
+  aspect-ratio:16 / 10;
+  overflow:hidden;
+  background:var(--paper-deep);
+}
+
+.project-shot img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top left;
+}
+
 .project-top{
   display:flex;
   align-items:baseline;
