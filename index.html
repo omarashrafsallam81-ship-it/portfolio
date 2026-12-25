@@ -3,235 +3,403 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Omar Ashraf — Junior Front-End Developer (Angular)</title>
-<meta name="description" content="Omar Ashraf, Junior Front-End Developer specialising in Angular. Responsive interfaces, REST API integration, 3 paid freelance client projects.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2314110d'/><text x='50' y='69' font-size='54' font-family='Georgia,serif' fill='%23f4f1eb' text-anchor='middle'>O</text></svg>">
-<meta name="theme-color" content="#f4f1eb">
+<title>Omar Sallam — Angular Front-End Developer</title>
+<meta name="description" content="Omar Sallam, front-end developer building responsive interfaces with Angular and TypeScript. Live projects, Arabic-first sites and REST API work.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e11d2e'/><text x='50' y='71' font-size='58' font-family='Helvetica,Arial,sans-serif' font-weight='bold' fill='%23ffffff' text-anchor='middle'>O</text></svg>">
+<meta name="theme-color" content="#e11d2e">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Omar Ashraf — Junior Front-End Developer (Angular)">
-<meta property="og:description" content="Junior front-end developer specialising in Angular. Responsive interfaces, REST API integration, 3 paid freelance client projects.">
-<meta property="og:site_name" content="Omar Ashraf">
-<meta name="twitter:card" content="summary">
+<meta property="og:title" content="Omar Sallam — Angular Front-End Developer">
+<meta property="og:description" content="Front-end developer building responsive interfaces with Angular and TypeScript.">
+<meta property="og:image" content="assets/work/freshcart.webp">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Omar Ashraf Shehata El-Saeed","jobTitle":"Junior Front-End Developer","knowsAbout":["Angular","TypeScript","JavaScript","REST APIs","HTML5","CSS3"],"email":"mailto:omarashrafsallam81@gmail.com","telephone":"+201011475935","address":{"@type":"PostalAddress","addressCountry":"EG"},"sameAs":["https://github.com/omarashrafsallam81-ship-it","https://www.linkedin.com/in/omar-sallam-245188264"]}
+{"@context":"https://schema.org","@type":"Person","name":"Omar Sallam","jobTitle":"Angular Front-End Developer","knowsAbout":["Angular","TypeScript","JavaScript","REST APIs","HTML5","CSS3"],"email":"mailto:omarashrafsallam81@gmail.com","telephone":"+201011475935","address":{"@type":"PostalAddress","addressCountry":"EG"},"sameAs":["https://github.com/omarashrafsallam81-ship-it","https://www.linkedin.com/in/omar-sallam-245188264"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip-link" href="#work">Skip to work</a>
+<a class="skip-link" href="#work">Skip to projects</a>
 
 <header class="site-head">
   <div class="wrap head-inner">
-    <a class="mark" href="#top">Omar Ashraf</a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg></span>
+      Omar Sallam
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#top" class="is-active">Home</a>
       <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
+    <a class="btn-cv" href="assets/cv/Omar-Sallam-CV.pdf" download="Omar-Sallam-CV.pdf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4 20h16"/></svg>
+      Download CV
+    </a>
   </div>
 </header>
 
 <main id="top">
 
-  <section class="hero wrap">
-    <p class="kicker">Junior Front-End Developer<span class="slash">/</span>Angular</p>
-    <h1>I build clean, responsive web interfaces with <em>Angular</em>.</h1>
-    <div class="hero-foot">
-      <p class="lede">University student turned front-end developer. I turn client requirements into fast, accessible interfaces, and I have shipped 3 paid freelance client projects while finishing my degree.</p>
-      <div class="actions">
-        <a class="btn btn-solid" href="#work">See my work<span aria-hidden="true">&rarr;</span></a>
-        <a class="btn" href="mailto:omarashrafsallam81@gmail.com">Get in touch</a>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z"/></svg> Angular Front-End Developer</p>
+        <h1>Hi, I'm<br>Omar <span class="accent">Sallam</span></h1>
+        <p class="lede">I build responsive, fast interfaces with Angular and TypeScript — clean components, real API calls, and layouts that hold up on every screen.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="#work">View Projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></svg>
+            Contact Me
+          </a>
+        </div>
+        <ul class="socials">
+          <li><a href="https://github.com/omarashrafsallam81-ship-it" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/omar-sallam-245188264" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+          <li><a href="mailto:omarashrafsallam81@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></svg></a></li>
+          <li><a href="tel:+201011475935" aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <span class="glow"></span>
+        <span class="dots"></span>
+        <span class="arc"></span>
+        <div class="code-card">
+          <div class="bar"><i></i><i></i><i></i><span>hero.component.ts</span></div>
+          <pre><code><span class="c-com">// app/hero.component.ts</span>
+<span class="c-key">import</span> { <span class="c-typ">Component</span>, <span class="c-typ">signal</span> } <span class="c-key">from</span> <span class="c-str">'@angular/core'</span>;
+
+<span class="c-pun">@</span><span class="c-fn">Component</span>({
+  selector: <span class="c-str">'app-hero'</span>,
+  standalone: <span class="c-key">true</span>,
+  template: <span class="c-str">`&lt;h1&gt;{{ title() }}&lt;/h1&gt;`</span>,
+})
+<span class="c-key">export class</span> <span class="c-typ">HeroComponent</span> {
+  title = <span class="c-fn">signal</span>(<span class="c-str">'Angular Front-End Developer'</span>);
+}</code></pre>
+        </div>
+        <div class="chip chip-a"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg> TypeScript <small>5.x</small></div>
+        <div class="chip chip-b"><span class="tick" aria-hidden="true">&#10003;</span> ng build <small>compiled</small></div>
       </div>
     </div>
+  </section>
+
+  <section class="wrap" aria-label="At a glance">
     <ul class="stats">
       <li>
-        <span class="stat-value">3</span>
-        <span class="stat-label">paid freelance client projects</span>
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span>
+        <div><div class="val">12 live projects</div><div class="lbl">all linked below</div></div>
       </li>
       <li>
-        <span class="stat-value">Angular 17&ndash;22</span>
-        <span class="stat-label">components, routing, guards, forms</span>
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg></span>
+        <div><div class="val">Angular &middot; TypeScript</div><div class="lbl">core stack</div></div>
       </li>
       <li>
-        <span class="stat-value">REST APIs</span>
-        <span class="stat-label">integration and CRUD</span>
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11.6V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.4"/></svg></span>
+        <div><div class="val">Zagazig University</div><div class="lbl">final-year student</div></div>
+      </li>
+      <li>
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+        <div><div class="val">Egypt</div><div class="lbl"><span class="dot-live"></span>available for work</div></div>
       </li>
     </ul>
   </section>
 
-  <section id="work" class="section wrap">
-    <div class="sec-head">
-      <p class="label">01 &mdash; Selected work</p>
-      <h2>Selected work</h2>
-    </div>
-
-    <div class="projects">
-
-      <article class="project">
-        <figure class="project-shot">
-          <img src="assets/work/freshcart.webp" alt="FreshCart storefront with a green hero banner reading Quality You Can Taste and Trust" width="1200" height="750" loading="lazy" decoding="async">
-        </figure>
-        <div class="project-top">
-          <span class="idx" aria-hidden="true">01</span>
-          <h3>Angular E-commerce App</h3>
+  <section id="work" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">01 — Selected work</p>
+          <h2>Featured Projects</h2>
         </div>
-        <p>Product listing, cart flow and API integration built with Angular. Handles data fetching, state across components and responsive layouts.</p>
-        <ul class="tags"><li>Angular</li><li>TypeScript</li><li>REST API</li></ul>
-        <div class="project-links">
-          <a href="https://freshcart-omar-div.vercel.app/" target="_blank" rel="noopener">Live demo<span aria-hidden="true">&#8599;</span></a>
-          <a href="https://github.com/omarashrafsallam81-ship-it/freshcart" target="_blank" rel="noopener">Code<span aria-hidden="true">&#8599;</span></a>
-        </div>
-      </article>
+        <p class="sec-note">Concept sites designed and built for businesses in Egypt and Saudi Arabia. Arabic-first, right-to-left, and responsive from 390px up.</p>
+      </div>
 
-      <article class="project">
-        <figure class="project-shot">
-          <img src="assets/work/social.webp" alt="Nexus social app login screen" width="1200" height="750" loading="lazy" decoding="async">
-        </figure>
-        <div class="project-top">
-          <span class="idx" aria-hidden="true">02</span>
-          <h3>Social App</h3>
-        </div>
-        <p>A social application built with Angular and a REST API: posts, feeds and interactive UI backed by live data.</p>
-        <ul class="tags"><li>Angular</li><li>RxJS</li><li>API</li></ul>
-        <div class="project-links">
-          <a href="https://social-app-three-sable.vercel.app/" target="_blank" rel="noopener">Live demo<span aria-hidden="true">&#8599;</span></a>
-          <a href="https://github.com/omarashrafsallam81-ship-it/Social-APP" target="_blank" rel="noopener">Code<span aria-hidden="true">&#8599;</span></a>
-        </div>
-      </article>
+      <div class="grid-projects">
 
-      <article class="project">
-        <figure class="project-shot">
-          <img src="assets/work/adasa.webp" alt="Adasa Arabic photography magazine homepage with a dark hero" width="1200" height="750" loading="lazy" decoding="async">
-        </figure>
-        <div class="project-top">
-          <span class="idx" aria-hidden="true">03</span>
-          <h3>Adasa &mdash; Photography Magazine</h3>
-        </div>
-        <p>Multi-page Angular site with routing and an RTL Arabic layout: home, about and contact pages built from separate components.</p>
-        <ul class="tags"><li>Angular</li><li>TypeScript</li><li>Routing</li><li>RTL</li></ul>
-        <div class="project-links">
-          <a href="https://adasa-app-eight.vercel.app" target="_blank" rel="noopener">Live demo<span aria-hidden="true">&#8599;</span></a>
-          <a href="https://github.com/omarashrafsallam81-ship-it/Adasa-App" target="_blank" rel="noopener">Code<span aria-hidden="true">&#8599;</span></a>
-        </div>
-      </article>
+        <article class="card">
+          <div class="shot"><img src="assets/work/clinic-demo.webp" alt="Dental clinic website hero with booking panel" width="1200" height="750" loading="eager" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Madā Dental Clinic</h3><span class="ar" lang="ar">عيادة مَدَى</span></div>
+            <p>A clinic site for a practice in Riyadh: treatments, pricing and a booking path that stays on the page.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Healthcare</li><li>Booking</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/clinic-demo/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
 
-      <article class="project">
-        <figure class="project-shot">
-          <img src="assets/work/cosmos.webp" alt="COSMOS dashboard showing the next rocket launch with mission details" width="1200" height="750" loading="lazy" decoding="async">
-        </figure>
-        <div class="project-top">
-          <span class="idx" aria-hidden="true">04</span>
-          <h3>COSMOS &mdash; Space Dashboard</h3>
-        </div>
-        <p>Dashboard that pulls upcoming rocket launches from the SpaceDevs API and planet data from a public solar-system API, and renders them into cards with vanilla JavaScript.</p>
-        <ul class="tags"><li>JavaScript</li><li>REST API</li><li>HTML</li><li>CSS</li></ul>
-        <div class="project-links">
-          <a href="https://cosmos-space-dashboard-ruddy.vercel.app" target="_blank" rel="noopener">Live demo<span aria-hidden="true">&#8599;</span></a>
-          <a href="https://github.com/omarashrafsallam81-ship-it/cosmos-space-dashboard" target="_blank" rel="noopener">Code<span aria-hidden="true">&#8599;</span></a>
-        </div>
-      </article>
+        <article class="card">
+          <div class="shot"><img src="assets/work/realestate-demo.webp" alt="Real-estate landing page with a night photograph of a compound" width="1200" height="750" loading="eager" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Lujain Residences</h3><span class="ar" lang="ar">لُجَين</span></div>
+            <p>Real-estate page for a gated compound in Riyadh: unit types, prices in SAR and an enquiry flow.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Real estate</li><li>Bilingual</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/realestate-demo/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
 
-    </div>
+        <article class="card">
+          <div class="shot"><img src="assets/work/premium-demo.webp" alt="Fine-dining restaurant page with a dark dining-room photograph" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Maqam</h3><span class="ar" lang="ar">مقام</span></div>
+            <p>Fine-dining page for a contemporary Egyptian kitchen in Zamalek: tasting menu, gallery and reservations.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Restaurant</li><li>Typography</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/premium-demo/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
 
-    <p class="subhead">Team projects</p>
+        <article class="card">
+          <div class="shot"><img src="assets/work/clothing-demo.webp" alt="Clothing store page with a rail of garments" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Kiswa</h3><span class="ar" lang="ar">كِسوة</span></div>
+            <p>Clothing store page: collections, product cards with prices, and store information for a shop in Zagazig.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Retail</li><li>Product cards</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/clothing-demo/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
 
-    <div class="projects projects-team">
+        <article class="card">
+          <div class="shot"><img src="assets/work/cafe-demo.webp" alt="Cafe page with a close-up of coffee being poured" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Qahwa Al-Nasya</h3><span class="ar" lang="ar">قهوة الناصية</span></div>
+            <p>Café and restaurant page with menu, opening hours and location details, built to load fast on a phone.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Café</li><li>Menu</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/cafe-demo/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
 
-      <article class="project">
-        <div class="project-top">
-          <span class="idx" aria-hidden="true">05</span>
-          <h3>Shamel Shopping</h3>
-        </div>
-        <p>Team project: shopping website interface. I contributed the front-end UI implementation and responsive components.</p>
-        <ul class="tags"><li>HTML/CSS</li><li>JavaScript</li><li>Team</li></ul>
-      </article>
+        <article class="card">
+          <div class="shot"><img src="assets/work/gym-demo.webp" alt="Gym page with a dark photograph of a training floor" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Hadeed</h3><span class="ar" lang="ar">حديد</span></div>
+            <p>Gym page with class schedule, coaching team and membership options, laid out for a one-thumb scroll.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Fitness</li><li>Schedule</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/gym-demo/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
 
-      <article class="project">
-        <div class="project-top">
-          <span class="idx" aria-hidden="true">06</span>
-          <h3>Zone</h3>
-        </div>
-        <p>Team project: web application where I handled front-end implementation and layout consistency.</p>
-        <ul class="tags"><li>Front-end</li><li>Team</li></ul>
-      </article>
+        <article class="card">
+          <div class="shot"><img src="assets/work/restaurant-demo.webp" alt="Grill house page with a photograph of charcoal-grilled food" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Dukhan Grill</h3><span class="ar" lang="ar">مشويات دخان</span></div>
+            <p>Grill house menu page: dishes with prices, an offer banner and delivery details for a Zagazig restaurant.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Restaurant</li><li>Menu</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/restaurant-demo/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
 
+        <article class="card">
+          <div class="shot"><img src="assets/work/meead-booking.webp" alt="Appointment booking interface with a time-slot list" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <div class="name"><h3>Meead Booking</h3><span class="ar" lang="ar">مِيعاد</span></div>
+            <p>A booking flow for the same clinic: choose a service, pick a slot from the schedule, confirm the appointment.</p>
+            <ul class="tags"><li>Arabic RTL</li><li>Booking flow</li><li>Forms</li></ul>
+            <a class="go" href="https://omarashrafsallam81-ship-it.github.io/meead-booking/" target="_blank" rel="noopener">View live
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="subhead">Angular applications</p>
+      <div class="grid-apps">
+
+        <article class="app">
+          <div class="shot"><img src="assets/work/freshcart.webp" alt="FreshCart storefront with a green hero banner" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>FreshCart</h3>
+            <p>E-commerce storefront: product listing, cart flow and REST API integration.</p>
+            <div class="links">
+              <a href="https://freshcart-omar-div.vercel.app/" target="_blank" rel="noopener">Live</a>
+              <a class="ghost" href="https://github.com/omarashrafsallam81-ship-it/freshcart" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="app">
+          <div class="shot"><img src="assets/work/social.webp" alt="Nexus social app sign-in screen" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>Nexus Social</h3>
+            <p>Social app on a REST API: posts, feed and interactive UI states.</p>
+            <div class="links">
+              <a href="https://social-app-omar-div.vercel.app/" target="_blank" rel="noopener">Live</a>
+              <a class="ghost" href="https://github.com/omarashrafsallam81-ship-it/Social-APP" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="app">
+          <div class="shot"><img src="assets/work/adasa.webp" alt="Adasa Arabic photography magazine homepage" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>Adasa</h3>
+            <p>Multi-page Angular magazine with routing and an Arabic RTL layout.</p>
+            <div class="links">
+              <a href="https://adasa-app-eight.vercel.app" target="_blank" rel="noopener">Live</a>
+              <a class="ghost" href="https://github.com/omarashrafsallam81-ship-it/Adasa-App" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="app">
+          <div class="shot"><img src="assets/work/cosmos.webp" alt="COSMOS space dashboard with launch data" width="1200" height="750" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>COSMOS</h3>
+            <p>Dashboard pulling launches and planet data from public APIs.</p>
+            <div class="links">
+              <a href="https://cosmos-space-dashboard-ruddy.vercel.app" target="_blank" rel="noopener">Live</a>
+              <a class="ghost" href="https://github.com/omarashrafsallam81-ship-it/cosmos-space-dashboard" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
     </div>
   </section>
 
-  <section id="skills" class="section wrap">
-    <div class="sec-head">
-      <p class="label">02 &mdash; Skills</p>
-      <h2>Skills</h2>
-    </div>
-    <div class="skills">
-      <div class="skill-group">
-        <h3>Languages</h3>
-        <ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li></ul>
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">02 — About</p>
+          <h2>About me</h2>
+        </div>
       </div>
-      <div class="skill-group">
-        <h3>Angular</h3>
-        <ul><li>Components</li><li>Services</li><li>Routing &amp; Guards</li><li>Reactive &amp; template forms</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Styling</h3>
-        <ul><li>Sass / SCSS</li><li>Tailwind CSS</li><li>Bootstrap</li><li>Flexbox &amp; Grid</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Data &amp; tools</h3>
-        <ul><li>REST APIs &amp; CRUD</li><li>RxJS (working knowledge)</li><li>Git &amp; GitHub</li><li>Postman, Figma, Firebase</li></ul>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I'm a front-end developer in Egypt, finishing a degree at <strong>Zagazig University</strong> while building for the web. I started with HTML, CSS and JavaScript, then moved into Angular through the DEBI front-end track and an NTI web design course.</p>
+          <p>Since then I've delivered <strong>three paid freelance projects</strong> and built a set of Arabic-first sites for businesses in Egypt and Saudi Arabia. I like the part where a rough requirement turns into a clean component tree — and the part where the page still works on a 390px screen.</p>
+          <p>I'm looking for a junior Angular role, remote or on site in Egypt.</p>
+        </div>
+        <aside class="facts">
+          <h3>At a glance</h3>
+          <dl>
+            <div class="row"><dt>Based in</dt><dd>Egypt</dd></div>
+            <div class="row"><dt>Focus</dt><dd>Angular front-end</dd></div>
+            <div class="row"><dt>Education</dt><dd>Zagazig University, 2022 – 2027 (expected)</dd></div>
+            <div class="row"><dt>Training</dt><dd>DEBI Front-End with Angular · NTI Web Designer</dd></div>
+            <div class="row"><dt>Languages</dt><dd>Arabic (native), English</dd></div>
+          </dl>
+        </aside>
       </div>
     </div>
   </section>
 
-  <section id="about" class="section wrap">
-    <div class="sec-head">
-      <p class="label">03 &mdash; About</p>
-      <h2>About</h2>
-    </div>
-    <div class="about">
-      <div class="about-copy">
-        <p>I am a final-year student at Zagazig University and a self-taught front-end developer. I started with HTML, CSS and JavaScript, then moved into Angular through the DEBI front-end track and an NTI web design course.</p>
-        <p>Since then I have delivered 3 paid freelance client projects through Freelancer Yard, Nafezly and Kafil: translating requirements into responsive pages, organising components, and improving usability and visual consistency.</p>
-        <p>I care about interfaces that are simple to use, easy to maintain, and that work on any screen.</p>
+  <section id="skills" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">03 — Skills</p>
+          <h2>Skills</h2>
+        </div>
+        <p class="sec-note">The tools I work in every day, and the parts of Angular I use to build a page from scratch.</p>
       </div>
-      <aside class="facts">
-        <h3>At a glance</h3>
-        <dl>
-          <dt>Based in</dt><dd>Egypt</dd>
-          <dt>Focus</dt><dd>Angular front-end</dd>
-          <dt>Education</dt><dd>Bachelor's degree &mdash; Zagazig University, 2022 &ndash; 2027 (expected)</dd>
-          <dt>Training</dt><dd>DEBI Front-End with Angular &middot; NTI Web Designer</dd>
-          <dt>Languages</dt><dd>Arabic (native), English</dd>
-        </dl>
-      </aside>
+
+      <div class="skills-tiles">
+        <div class="tile" style="--brand:#dd0031"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z"/></svg></span><span>Angular</span></div>
+        <div class="tile" style="--brand:#3178c6"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg></span><span>TypeScript</span></div>
+        <div class="tile" style="--brand:#e8b800"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg></span><span>JavaScript</span></div>
+        <div class="tile" style="--brand:#e34f26"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg></span><span>HTML5</span></div>
+        <div class="tile" style="--brand:#1572b6"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg></span><span>CSS3</span></div>
+        <div class="tile" style="--brand:#cc6699"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0c6.627 0 12 5.373 12 12s-5.373 12-12 12S0 18.627 0 12 5.373 0 12 0zM9.615 15.998c.175.645.156 1.248-.024 1.792l-.065.18c-.024.061-.052.12-.078.176-.14.29-.326.56-.555.81-.698.759-1.672 1.047-2.09.805-.45-.262-.226-1.335.584-2.19.871-.918 2.12-1.509 2.12-1.509v-.003l.108-.061zm9.911-10.861c-.542-2.133-4.077-2.834-7.422-1.645-1.989.707-4.144 1.818-5.693 3.267C4.568 8.48 4.275 9.98 4.396 10.607c.427 2.211 3.457 3.657 4.703 4.73v.006c-.367.18-3.056 1.529-3.686 2.925-.675 1.47.105 2.521.615 2.655 1.575.436 3.195-.36 4.065-1.649.84-1.261.766-2.881.404-3.676.496-.135 1.08-.195 1.83-.104 2.101.24 2.521 1.56 2.43 2.1-.09.539-.523.854-.674.944-.15.091-.195.12-.181.181.015.09.091.09.21.075.165-.03 1.096-.45 1.141-1.471.045-1.29-1.186-2.729-3.375-2.7-.9.016-1.471.091-1.875.256-.03-.045-.061-.075-.105-.105-1.35-1.455-3.855-2.475-3.75-4.41.03-.705.285-2.564 4.8-4.814 3.705-1.846 6.661-1.335 7.171-.21.733 1.604-1.576 4.59-5.431 5.024-1.47.165-2.235-.404-2.431-.615-.209-.225-.239-.24-.314-.194-.12.06-.045.255 0 .375.12.3.585.825 1.396 1.095.704.225 2.43.359 4.5-.45 2.324-.899 4.139-3.405 3.614-5.505l.073.067z"/></svg></span><span>Sass</span></div>
+        <div class="tile" style="--brand:#06b6d4"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></svg></span><span>Tailwind</span></div>
+        <div class="tile" style="--brand:#7952b3"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11.77 11.24H9.956V8.202h2.152c1.17 0 1.834.522 1.834 1.466 0 1.008-.773 1.572-2.174 1.572zm.324 1.206H9.957v3.348h2.231c1.459 0 2.232-.585 2.232-1.685s-.795-1.663-2.326-1.663zM24 11.39v1.218c-1.128.108-1.817.944-2.226 2.268-.407 1.319-.463 2.937-.42 4.186.045 1.3-.968 2.5-2.337 2.5H4.985c-1.37 0-2.383-1.2-2.337-2.5.043-1.249-.013-2.867-.42-4.186-.41-1.324-1.1-2.16-2.228-2.268V11.39c1.128-.108 1.819-.944 2.227-2.268.408-1.319.464-2.937.42-4.186-.045-1.3.968-2.5 2.338-2.5h14.032c1.37 0 2.382 1.2 2.337 2.5-.043 1.249.013 2.867.42 4.186.409 1.324 1.098 2.16 2.226 2.268zm-7.927 2.817c0-1.354-.953-2.333-2.368-2.488v-.057c1.04-.169 1.856-1.135 1.856-2.213 0-1.537-1.213-2.538-3.062-2.538h-4.16v10.172h4.181c2.218 0 3.553-1.086 3.553-2.876z"/></svg></span><span>Bootstrap</span></div>
+        <div class="tile" style="--brand:#b7178c"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7.402 2.343c-2.224.984-3.615 2.583-4.4 3.747-.852 1.268-1.184 2.319-1.184 2.328-.002.036.005-.017 0 .019-.246.7-.473 1.798-.473 1.807-.265 1.344-.142 2.593-.142 2.612l.029.246a9.58 9.58 0 01.132-1.012c.019-.133.37-2.016 1.694-3.511.142-.218 1.675-2.233 4.495-2.233.606 0 1.24.094 1.874.283h.019c.038.01.87.313 1.173.464.284.142.786.36.795.36h.02c2.715 1.325 5.062 1.75 5.081 1.76.672.114 1.278.17 1.817.17 1.079 0 1.855-.236 2.262-.69.237-.26.307-.559.293-.814.019-.985-.785-2.044-1.467-2.754a10.868 10.868 0 00-1.542-1.344c-2.044-1.514-4.23-2.28-6.52-2.28-2.347.009-3.937.832-3.956.842zm7.419 2.659c.284 0 .511.227.511.51a.509.509 0 01-.511.512.509.509 0 01-.511-.511c0-.284.227-.511.511-.511zm-6.605-1.94c.075 0 .123.019.142.019l3.227 1.003-.123.255-1.543-.482c-.548-.17-1.12-.351-1.656-.52-.01 0-.028-.01-.047-.01-.02 0-.048 0-.067.01-.293.075-1.097.359-1.334.785a.481.481 0 00-.038.378c0 .01.17.54.596 1.088l2.14-.104 1.428-.066-.142.293-3.549.17c-.53-.643-.738-1.286-.738-1.286C6.181 3.554 8.083 3.07 8.083 3.07c.045-.001.09-.006.133-.01zm11.223 15.747c2.177-.946 3.104-2.584 3.104-2.584 2.035-2.772 1.344-5.697 1.344-5.697-1.296 2.82-2.48 3.596-2.48 3.596 3.19-4.854.02-7.788.02-7.788C22.723 9.1 21 12.468 21 12.468c-1.448 3.048-3.502 4.136-3.502 4.136 2.29.426 3.975-1.117 3.975-1.117-3.284 3.549-6.842 3.379-6.842 3.379 1.495 1.675 3.738 1.533 3.738 1.533-2.934.69-5.688-.284-7.95-2.167-.425-.35-.832-.73-1.21-1.136-.144-.15-.28-.31-.417-.464-.047 1.751 1.779 3.379 1.779 3.379-2.29-.947-3.34-3-3.34-3s-1.543-2.631-.426-5.631c1.107-2.962 4.419-3.626 4.504-3.645-.251-.117-.644-.292-.814-.367-.293-.142-1.145-.455-1.145-.455a6.397 6.397 0 00-1.798-.274c-2.792 0-4.277 2.11-4.277 2.11-1.316 1.477-1.628 3.388-1.628 3.388-.37 1.827.028 3.748.028 3.748s.038.151.048.217c.303.72.69 1.43 1.145 2.101 2.46 3.672 6.454 4.94 6.454 4.94 5.914 2.006 9.955-.946 9.955-.946 3.72-2.555 4.467-5.508 4.467-5.508-3.01 2.338-4.306 2.12-4.306 2.12zM1.307 14.948a12.545 12.545 0 01-.36-1.78c-.01-.098-.025-.207-.037-.302 0 0-.133-1.287.151-2.697 0 0 .01-.038.02-.095.036-.203.093-.407.132-.577.085-.37.208-.814.33-1.174 0 0 1.307-4.287 5.726-6.245 0 0 1.524-.805 3.823-.862-.162-.16-.349-.329-.51-.435-1.08-.72-2.688-.956-3.663.057-.293.303-.54.634-.814.937-.312.34-.69.624-1.126.785-.378.142-.757.114-1.145.18-.397.066-.804.208-1.126.464-.35.284-.492.662-.53 1.097-.038.341-.028.691-.047 1.032-.048 1.003-.37 1.287-1.089 1.845-.303.227-.558.53-.747.852-.568 1.003.34 2.044.388 3.057.01.208-.01.416-.085.615-.076.217-.228.36-.35.54-.171.236-.285.52-.237.813.047.293.199.568.34.823.275.455.616.862.975 1.25.012.016.038.04.054.052l-.073-.232z"/></svg></span><span>RxJS</span></div>
+        <div class="tile" style="--brand:#f05032"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg></span><span>Git</span></div>
+        <div class="tile" style="--brand:#181717"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span>GitHub</span></div>
+        <div class="tile" style="--brand:#ff6c37"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.527.099C6.955-.744.942 3.9.099 10.473c-.843 6.572 3.8 12.584 10.373 13.428 6.573.843 12.587-3.801 13.428-10.374C24.744 6.955 20.101.943 13.527.099zm2.471 7.485a.855.855 0 0 0-.593.25l-4.453 4.453-.307-.307-.643-.643c4.389-4.376 5.18-4.418 5.996-3.753zm-4.863 4.861l4.44-4.44a.62.62 0 1 1 .847.903l-4.699 4.125-.588-.588zm.33.694l-1.1.238a.06.06 0 0 1-.067-.032.06.06 0 0 1 .01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074 0 0 1-.085-.039.072.072 0 0 1 .013-.093zm-3.646 6.058a.076.076 0 0 1-.069-.083.077.077 0 0 1 .022-.046h.002l.946-.946 1.222 1.222-2.123-.147zm2.425-1.256a.228.228 0 0 0-.117.256l.203.865a.125.125 0 0 1-.211.117h-.003l-.934-.934-.294-.295 3.762-3.758 1.82-.393.874.874c-1.255 1.102-2.971 2.201-5.1 3.268zm5.279-3.428h-.002l-.839-.839 4.699-4.125a.952.952 0 0 0 .119-.127c-.148 1.345-2.029 3.245-3.977 5.091zm3.657-6.46l-.003-.002a1.822 1.822 0 0 1 2.459-2.684l-1.61 1.613a.119.119 0 0 0 0 .169l1.247 1.247a1.817 1.817 0 0 1-2.093-.343zm2.578 0a1.714 1.714 0 0 1-.271.218h-.001l-1.207-1.207 1.533-1.533c.661.72.637 1.832-.054 2.522zM18.855 6.05a.143.143 0 0 0-.053.157.416.416 0 0 1-.053.45.14.14 0 0 0 .023.197.141.141 0 0 0 .084.03.14.14 0 0 0 .106-.05.691.691 0 0 0 .087-.751.138.138 0 0 0-.194-.033z"/></svg></span><span>Postman</span></div>
+        <div class="tile" style="--brand:#f24e1e"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></svg></span><span>Figma</span></div>
+        <div class="tile" style="--brand:#e8a800"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19.455 8.369c-.538-.748-1.778-2.285-3.681-4.569-.826-.991-1.535-1.832-1.884-2.245a146 146 0 0 0-.488-.576l-.207-.245-.113-.133-.022-.032-.01-.005L12.57 0l-.609.488c-1.555 1.246-2.828 2.851-3.681 4.64-.523 1.064-.864 2.105-1.043 3.176-.047.241-.088.489-.121.738-.209-.017-.421-.028-.632-.033-.018-.001-.035-.002-.059-.003a7.46 7.46 0 0 0-2.28.274l-.317.089-.163.286c-.765 1.342-1.198 2.869-1.252 4.416-.07 2.01.477 3.954 1.583 5.625 1.082 1.633 2.61 2.882 4.42 3.611l.236.095.071.025.003-.001a9.59 9.59 0 0 0 2.941.568q.171.006.342.006c1.273 0 2.513-.249 3.69-.742l.008.004.313-.145a9.63 9.63 0 0 0 3.927-3.335c1.01-1.49 1.577-3.234 1.641-5.042.075-2.161-.643-4.304-2.133-6.371m-7.083 6.695c.328 1.244.264 2.44-.191 3.558-1.135-1.12-1.967-2.352-2.475-3.665-.543-1.404-.87-2.74-.974-3.975.48.157.922.366 1.315.622 1.132.737 1.914 1.902 2.325 3.461zm.207 6.022c.482.368.99.712 1.513 1.028-.771.21-1.565.302-2.369.273a8 8 0 0 1-.373-.022c.458-.394.869-.823 1.228-1.279zm1.347-6.431c-.516-1.957-1.527-3.437-3.002-4.398-.647-.421-1.385-.741-2.194-.95.011-.134.026-.268.043-.4.014-.113.03-.216.046-.313.133-.689.332-1.37.589-2.025.099-.25.206-.499.321-.74l.004-.008c.177-.358.376-.719.61-1.105l.092-.152-.003-.001c.544-.851 1.197-1.627 1.942-2.311l.288.341c.672.796 1.304 1.548 1.878 2.237 1.291 1.549 2.966 3.583 3.612 4.48 1.277 1.771 1.893 3.579 1.83 5.375-.049 1.395-.461 2.755-1.195 3.933-.694 1.116-1.661 2.05-2.8 2.708-.636-.318-1.559-.839-2.539-1.599.79-1.575.952-3.28.479-5.072zm-2.575 5.397c-.725.939-1.587 1.55-2.09 1.856-.081-.029-.163-.06-.243-.093l-.065-.026c-1.49-.616-2.747-1.656-3.635-3.01-.907-1.384-1.356-2.993-1.298-4.653.041-1.19.338-2.327.882-3.379.316-.07.638-.114.96-.131l.084-.002c.162-.003.324-.003.478 0 .227.011.454.035.677.07.073 1.513.445 3.145 1.105 4.852.637 1.644 1.694 3.162 3.144 4.515z"/></svg></span><span>Firebase</span></div>
+      </div>
+
+      <div class="caps">
+        <div>
+          <h3>Angular</h3>
+          <ul><li>Components &amp; services</li><li>Routing &amp; guards</li><li>Reactive forms</li><li>Standalone components</li></ul>
+        </div>
+        <div>
+          <h3>Data</h3>
+          <ul><li>REST APIs &amp; CRUD</li><li>RxJS observables</li><li>HTTP client</li><li>Error &amp; loading states</li></ul>
+        </div>
+        <div>
+          <h3>Styling</h3>
+          <ul><li>SCSS</li><li>Flexbox &amp; Grid</li><li>Responsive layouts</li><li>Right-to-left support</li></ul>
+        </div>
+        <div>
+          <h3>Workflow</h3>
+          <ul><li>Git &amp; GitHub</li><li>npm</li><li>Postman</li><li>Figma handoff</li></ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="contact" class="contact">
-  <div class="wrap">
-    <p class="label">04 &mdash; Contact</p>
-    <h2>Let's work together</h2>
-    <p class="contact-lede">I am open to junior front-end and Angular roles, remote or on site in Egypt.</p>
-    <div class="contact-grid">
-      <a class="contact-mail" href="mailto:omarashrafsallam81@gmail.com">omarashrafsallam81@gmail.com</a>
-      <a class="contact-tel" href="tel:+201011475935">0101 147 5935</a>
+    <div class="wrap">
+      <p class="eyebrow">04 — Contact</p>
+      <h2>Let's build something</h2>
+      <p class="lede-dark">Open to junior front-end and Angular roles, remote or on site in Egypt. Also available for freelance work.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:omarashrafsallam81@gmail.com">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></svg></span>
+          <span><span class="k">Email</span><span class="v">omarashrafsallam81@gmail.com</span></span>
+        </a>
+        <a class="contact-card" href="tel:+201011475935">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg></span>
+          <span><span class="k">Phone</span><span class="v">0101 147 5935</span></span>
+        </a>
+        <a class="contact-card" href="https://github.com/omarashrafsallam81-ship-it" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+          <span><span class="k">GitHub</span><span class="v">omarashrafsallam81-ship-it</span></span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/omar-sallam-245188264" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
+          <span><span class="k">LinkedIn</span><span class="v">omar-sallam-245188264</span></span>
+        </a>
+      </div>
+      <ul class="socials">
+        <li><a href="assets/cv/Omar-Sallam-CV.pdf" download="Omar-Sallam-CV.pdf" aria-label="Download CV">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4 20h16"/></svg>
+        </a></li>
+        <li><a href="https://github.com/omarashrafsallam81-ship-it" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/omar-sallam-245188264" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+        <li><a href="mailto:omarashrafsallam81@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></svg></a></li>
+      </ul>
     </div>
-    <ul class="social">
-      <li><a href="https://github.com/omarashrafsallam81-ship-it" target="_blank" rel="noopener">GitHub<span aria-hidden="true">&#8599;</span></a></li>
-      <li><a href="https://www.linkedin.com/in/omar-sallam-245188264" target="_blank" rel="noopener">LinkedIn<span aria-hidden="true">&#8599;</span></a></li>
-    </ul>
-  </div>
   </section>
 
 </main>
 
 <footer class="site-foot">
-  <div class="wrap">
-    <p>&copy; <span id="year"></span> Omar Ashraf. Built with plain HTML, CSS and a little JavaScript.</p>
+  <div class="wrap foot-inner">
+    <p>&copy; <span id="year">2026</span> Omar Sallam. Built with HTML, CSS and a little JavaScript.</p>
+    <a class="top" href="#top">Back to top
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+    </a>
   </div>
 </footer>
 
